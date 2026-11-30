@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-30",
+  "challenger_version": "v2026-11-30-r13",
+  "champion_version": "v2026-11-23-r12",
+  "challenger_holdout_auc": 0.9297128349547704,
+  "champion_holdout_auc": 0.9281447345963476,
+  "gate": 0.01,
+  "promoted": true,
+  "n_new_patients": 256,
+  "n_train_rows": 8278
+}
