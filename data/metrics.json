@@ -1,12 +1,12 @@
 {
-  "champion_version": "v2026-12-07-r14",
-  "trained_on": "2026-12-07",
-  "n_train_patients": 2848,
-  "n_train_rows": 8884,
-  "holdout_auc": 0.9285,
-  "holdout_avg_precision": 0.7991,
-  "last_run": "2026-12-07",
-  "last_outcome": "PROMOTED v2026-12-07-r14 (holdout AUC 0.9285 >= 0.9297 - gate 0.010)",
+  "champion_version": "v2026-12-15-r15",
+  "trained_on": "2026-12-15",
+  "n_train_patients": 3056,
+  "n_train_rows": 9418,
+  "holdout_auc": 0.9225,
+  "holdout_avg_precision": 0.7947,
+  "last_run": "2026-12-15",
+  "last_outcome": "PROMOTED v2026-12-15-r15 (holdout AUC 0.9225 >= 0.9285 - gate 0.010)",
   "drift": {
     "status": "first run",
     "max_psi": null
@@ -83,6 +83,12 @@
       "event": "promoted",
       "version": "v2026-12-07-r14",
       "holdout_auc": 0.9285
+    },
+    {
+      "date": "2026-12-15",
+      "event": "promoted",
+      "version": "v2026-12-15-r15",
+      "holdout_auc": 0.9225
     }
   ]
 }
