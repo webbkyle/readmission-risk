@@ -1,0 +1,73 @@
+{
+  "version": "v2026-12-28-r17",
+  "model": "lightgbm",
+  "trained_on": "2026-12-28",
+  "features": [
+    "age",
+    "sex_male",
+    "los_days",
+    "n_imp_12m",
+    "n_ed_12m",
+    "n_amb_12m",
+    "n_imp_all",
+    "days_since_last_discharge",
+    "n_conditions",
+    "n_meds",
+    "n_proc_12m",
+    "flag_diabetes",
+    "flag_hypertension",
+    "flag_heart_failure",
+    "flag_ckd",
+    "flag_depression",
+    "flag_obesity",
+    "bmi",
+    "sbp",
+    "dbp",
+    "hba1c",
+    "glucose",
+    "creatinine",
+    "egfr",
+    "sodium",
+    "potassium"
+  ],
+  "dropped_zero_variance": [
+    "flag_copd"
+  ],
+  "n_train_rows": 10677,
+  "n_train_patients": 3533,
+  "n_holdout_rows": 498,
+  "n_holdout_patients": 57,
+  "train_positive_rate": 0.1564109768661609,
+  "data_sha": "cf62deb0648e",
+  "seed": 42,
+  "metrics_holdout": {
+    "logistic_regression": {
+      "auc": 0.8705623826591568,
+      "avg_precision": 0.6770365333905659,
+      "brier": 0.12129887767791941,
+      "n": 498,
+      "positive_rate": 0.25301204819277107
+    },
+    "lightgbm_cv_auc_mean": 0.8746299947820262,
+    "lightgbm_cv_auc_std": 0.0121401507413926,
+    "lightgbm": {
+      "auc": 0.9282727427888718,
+      "avg_precision": 0.8062915416719096,
+      "brier": 0.09646277385278024,
+      "n": 498,
+      "positive_rate": 0.25301204819277107
+    },
+    "top_features": [
+      "days_since_last_discharge",
+      "age",
+      "egfr",
+      "los_days",
+      "n_proc_12m",
+      "sodium",
+      "n_meds",
+      "creatinine",
+      "bmi",
+      "glucose"
+    ]
+  }
+}
